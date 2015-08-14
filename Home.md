@@ -40,8 +40,8 @@ Newer (2012) algorithms:
 * [RFC 6986](https://tools.ietf.org/html/rfc6986) GOST R 34.11-2012 hash function
 * *More references to follow*
 
-[Assigned Oids](http://tk26.ru/methods/OID_TK_26/index.php) (in Russian)
-[Documents describing the usage of Russian GOST in different protocols](http://tk26.ru/methods/recommendation/) (in Russian)
+* [Assigned Oids](http://tk26.ru/methods/OID_TK_26/index.php) (in Russian)
+* [Documents describing the usage of Russian GOST in different protocols](http://tk26.ru/methods/recommendation/) (in Russian)
 
 Building and installing an engine
 ------------------
