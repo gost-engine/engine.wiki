@@ -9,6 +9,15 @@ Old version of this engine is included  into OpenSSL distribution in the engine/
 
 This project aims to extend and improve this engine and bring it up to date with newer standards.
 
+Status of the GOST support
+--------------------------
+Unfortunately, it is not enough to have protocol implementation handy in order to use algorithms in some protocol. There also needed support of plugging new algorithms in the protocol implementation. Moreover, even if protocol is fully supported by crypto library, some application can forbid use of new algorithms by calling
+some algorithm-specific APIs instead of generic ones.
+
+
+* Support for various [[protocol status|protocols]], supported by Openssl itself 
+* Support for GOST-enabled protocols in various opensource [[application status|applications]].
+
 Relevant Standards
 ------------------
 
@@ -37,3 +46,4 @@ See [[Building]]
 Using an engine
 ---------------
 Typical usage cases are described in README.gost file in the sources.
+
