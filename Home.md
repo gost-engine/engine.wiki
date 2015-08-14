@@ -48,5 +48,5 @@ See [[Building]]
 
 Using an engine
 ---------------
-Typical usage cases are described in README.gost file in the sources.
+Typical usage cases are described in [README.gost](../../blob/master/README.md) file in the sources.
 
