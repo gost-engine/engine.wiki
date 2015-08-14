@@ -28,8 +28,12 @@ Newer (2012) algorithms:
 
 *To be done*
 
-Building an engine
+[[Assigned Oids]]
+
+Building and installing an engine
 ------------------
+See [[Building]]
 
 Using an engine
 ---------------
+Typical usage cases are described in README.gost file in the sources.
