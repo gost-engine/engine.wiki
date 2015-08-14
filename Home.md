@@ -32,10 +32,13 @@ Usage of these algorithms in internet applications in
 * [RFC 4357](http://www.ietf.org/rfc/rfc4357.txt) Parameters and modes of operation.
 * [RFC 4490](http://www.ietf.org/rfc/rfc4490.txt) SMIME
 * [RFC 4491](http://www.ietf.org/rfc/rfc4491.txt) X509 PKI
+* *Here should be url for latest GOST TLS draft*
 
 Newer (2012) algorithms:
 
-*To be done*
+* [RFC 7091](https://tools.ietf.org/html/rfc7091) GOST R 34.10-2012 digital signature
+* [RFC 6986](https://tools.ietf.org/html/rfc6986) GOST R 34.11-2012 hash function
+* *More references to follow*
 
 [[Assigned Oids]]
 
