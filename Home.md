@@ -41,7 +41,7 @@ Newer (2012) algorithms:
 * *More references to follow*
 
 [Assigned Oids](http://tk26.ru/methods/OID_TK_26/index.php) (in Russian)
-
+[Documents describing the usage of Russian GOST in different protocols](http://tk26.ru/methods/recommendation/) (in Russian)
 
 Building and installing an engine
 ------------------
