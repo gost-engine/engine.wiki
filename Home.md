@@ -1,0 +1,35 @@
+Welcome to the engine wiki!
+============================
+
+engine is a loadable module for [openssl](http://www.openssl.org) library, which provides some extra functionality, such as hardware cryptoaccelerator support.
+
+This engine provides extra cryptoalgorithms - Russian national standard (GOST) algorithms.
+
+Old version of this engine is included  into OpenSSL distribution in the engine/ccgost directory.
+
+This project aims to extend and improve this engine and bring it up to date with newer standards.
+
+Relevant Standards
+------------------
+
+Older GOST algorithms are described in the IETF RFCS
+
+* [RFC 5830](http://www.ietf.org/rfc/rfc5830.txt) GOST 28147-89 encryption and MAC algorithm
+* [RFC 5831](http://www.ietf.org/rfc/rfc5831.txt) GOST R 34.11-94 hash algorithm
+* [RFC 5832](http://www.ietf.org/rfc/rfc5832.txt) GOST R 34.10-2001 digital signature algorithm  
+
+Usage of these algorithms in internet applications in 
+
+* [RFC 4357](http://www.ietf.org/rfc/rfc4357.txt) Parameters and modes of operation.
+* [RFC 4490](http://www.ietf.org/rfc/rfc4490.txt) SMIME
+* [RFC 4491](http://www.ietf.org/rfc/rfc4491.txt) X509 PKI
+
+Newer (2012) algorithms:
+
+*To be done*
+
+Building an engine
+------------------
+
+Using an engine
+---------------
