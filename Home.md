@@ -51,3 +51,10 @@ Using an engine
 ---------------
 Typical usage cases are described in [README.gost](../blob/master/README.gost) file in the sources.
 
+Test suite
+----------
+
+Description of the [[TestSuite]]
+
+
+
