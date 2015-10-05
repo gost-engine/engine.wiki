@@ -9,6 +9,15 @@ Old version of this engine is included  into OpenSSL distribution in the engine/
 
 This project aims to extend and improve this engine and bring it up to date with newer standards.
 
+Mailing list
+------------
+
+This project have mailing list. See [list archive page](http://www.wagner.pp.ru/list-archives/openssl-gost/).
+Send message to [openssl-gost+subsribe@lists.wagner.pp.ru](mailto:openssl-gost+subscribe@lists.wagner.pp.ru) 
+to subscribe and [openssl-gost+help@lists.wagner.pp.ru](mailto:openssl-gost+help@lists.wagner.pp.ru) for list manager information.
+
+Discussion in the mailing list is mainly in Russian.
+
 Status of the GOST support
 --------------------------
 Unfortunately, it is not enough to have protocol implementation handy in order to use algorithms in some protocol. There also needed support of plugging new algorithms in the protocol implementation. Moreover, even if protocol is fully supported by crypto library, some application can forbid use of new algorithms by calling
