@@ -15,10 +15,12 @@ PostgreSQL  | 8.4.0       | ?
 stunnel     | 4.15        | ?
 apache 2.2  | patch       | ?
 apache 2.4  |  ?          | ?
+nginx       | works (don't know since what version)  | ?
 dovecot     | config      | ?
 postfix     | config      | ?
 wget        | config      | ?
 lynx        | config      | ?
 mutt        | config      | ?
+openvpn     | patch       | ?
 
 
