@@ -9,7 +9,7 @@ TAP::Harness modules, which are part of the Perl distribution. Perl is
 required for building OpenSSL anyway.
 
 Current development branch of the OpenSSL includes OpenSSL::Test module
-which extends Test::More. But we don't user it because standalone build
+which extends Test::More. But we don't use it because standalone build
 system is intended to allow building of new version of engine with
 already released versions of OpenSSL.
 
